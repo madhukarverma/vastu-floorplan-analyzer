@@ -1,0 +1,199 @@
+1
+00:00:00,500 --> 00:00:13,165
+This is Vastu Checker: a small Python program that reads the map of a house, scores it out of one hundred using Vastu Shastra rules, and suggests simple ways to improve it.
+
+2
+00:00:13,165 --> 00:00:17,609
+There's no AI here, just geometry and clear rules.
+
+3
+00:00:17,609 --> 00:00:23,431
+We start it with one command, vastu app, and press F11 for full screen.
+
+4
+00:00:25,531 --> 00:00:31,687
+Let's open one of the seven sample houses: the Compact 1BHK studio.
+
+5
+00:00:31,687 --> 00:00:35,259
+It's a small flat, nine metres by nine.
+
+6
+00:00:35,259 --> 00:00:39,151
+The letters around the plan show that north points up.
+
+7
+00:00:39,151 --> 00:00:44,537
+Across the top is the living room, with a balcony in the north-east corner.
+
+8
+00:00:44,537 --> 00:00:50,305
+The bedroom runs down the west side, and a small passage sits right in the centre.
+
+9
+00:00:50,305 --> 00:00:58,165
+On the east side is the toilet, the dining area is at the bottom, and the kitchen is in the south-east corner.
+
+10
+00:00:58,165 --> 00:01:02,079
+The brown square on the top wall is the main door.
+
+11
+00:01:03,179 --> 00:01:06,695
+Now we click Analyse, or press F5.
+
+12
+00:01:06,695 --> 00:01:10,075
+A three-by-three grid appears over the house.
+
+13
+00:01:10,075 --> 00:01:19,284
+It's the simplest form of the Vastu Purusha mandala: eight boxes for the eight directions, and the centre, called the Brahmasthan.
+
+14
+00:01:19,284 --> 00:01:28,387
+Each room earns up to ten points for the box it sits in, important rooms count more, and the house gets a score out of one hundred.
+
+15
+00:01:28,387 --> 00:01:31,661
+This studio scores 82.4.
+
+16
+00:01:31,661 --> 00:01:33,233
+Excellent.
+
+17
+00:01:34,333 --> 00:01:39,437
+Green means a good spot, yellow is okay, and red is a problem.
+
+18
+00:01:39,437 --> 00:01:48,044
+The kitchen is in the south-east, Agni's fire corner, so it gets a full ten, and the balcony keeps the north-east open.
+
+19
+00:01:48,044 --> 00:01:53,579
+The weak spot is the toilet: it's in the east, worth only three out of ten.
+
+20
+00:01:53,579 --> 00:01:58,585
+The whole panel scrolls, and the report card explains every step.
+
+21
+00:01:58,585 --> 00:02:10,706
+There's even a sun check: a west wall gets the hot afternoon sun, about sixty-five degrees on a Delhi summer day, so the living room and the bedroom get a shading tip.
+
+22
+00:02:11,806 --> 00:02:19,442
+The program also plays a swap game: it tries exchanging rooms and keeps any swap that raises the score.
+
+23
+00:02:19,442 --> 00:02:25,083
+Here it suggests swapping the toilet and the dining area, so let's do it by hand.
+
+24
+00:02:25,083 --> 00:02:27,738
+Tab switches to select mode.
+
+25
+00:02:27,738 --> 00:02:33,866
+I pick up the toilet and drop it on the dining area, and the two rooms swap places.
+
+26
+00:02:33,866 --> 00:02:37,331
+Analyse again: 86.6.
+
+27
+00:02:37,331 --> 00:02:41,031
+Every change can be undone with Control Z.
+
+28
+00:02:42,131 --> 00:02:44,829
+Two rooms can never overlap.
+
+29
+00:02:44,829 --> 00:02:55,206
+If I drag the kitchen onto the much bigger bedroom, they can't fit in each other's place, so the kitchen snaps back and a red message explains why.
+
+30
+00:02:55,206 --> 00:03:02,742
+The same check guards every edit: R rotates a room, the arrow keys nudge it, and Delete removes it.
+
+31
+00:03:02,742 --> 00:03:07,553
+Rotating the living room would hit the bedroom, so that's refused.
+
+32
+00:03:07,553 --> 00:03:10,059
+Deleting the balcony works.
+
+33
+00:03:11,159 --> 00:03:15,264
+Rooms can also be added just by typing a size.
+
+34
+00:03:15,264 --> 00:03:22,517
+A four-by-four room doesn't fit anywhere, so a red message appears and stays until I change the numbers.
+
+35
+00:03:22,517 --> 00:03:26,195
+Two by two, room type pooja, and Add room.
+
+36
+00:03:26,195 --> 00:03:33,076
+The program finds the free space by itself: the north-east, the holiest corner in Vastu.
+
+37
+00:03:33,076 --> 00:03:37,314
+Analyse, and the new pooja room scores a perfect ten.
+
+38
+00:03:38,414 --> 00:03:41,410
+Direction is everything in Vastu.
+
+39
+00:03:41,410 --> 00:03:48,422
+If this same flat faced another way, with north to the right, the kitchen would land in the north-east.
+
+40
+00:03:48,422 --> 00:03:55,134
+One turn of the compass, and the score drops from 82.4 to 44.5.
+
+41
+00:03:56,434 --> 00:03:59,196
+You can also draw your own house.
+
+42
+00:03:59,196 --> 00:04:06,153
+In edit mode, choose a room type and drag on the plan: here's a kitchen in the south-east corner.
+
+43
+00:04:06,153 --> 00:04:11,965
+Place the main door on a wall, analyse, and the kitchen scores ten out of ten.
+
+44
+00:04:11,965 --> 00:04:15,751
+Houses can be saved and opened as small files.
+
+45
+00:04:16,850 --> 00:04:19,915
+The seven samples cover the whole range.
+
+46
+00:04:19,915 --> 00:04:23,679
+The worst-case house scores just 17.6.
+
+47
+00:04:23,679 --> 00:04:27,317
+The well-planned one scores 91.4.
+
+48
+00:04:27,317 --> 00:04:33,321
+The same report card is also available in the terminal, with vastu analyze.
+
+49
+00:04:35,421 --> 00:04:44,773
+Vastu Checker is pure Python, with no AI and no extra libraries, and it's checked by twenty-three automated tests.
+
+50
+00:04:44,773 --> 00:04:46,872
+Thank you for watching.

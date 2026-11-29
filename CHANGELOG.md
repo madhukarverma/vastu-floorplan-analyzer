@@ -6,6 +6,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- 5-minute narrated demo video (`video/vastu-checker-demo.mp4`, with subtitles), plus its
+  script and the recorder that renders it from the real app (`video/`).
+
 ### Changed
 
 - The whole right-hand panel now scrolls (scrollbar plus mouse wheel anywhere over it), not

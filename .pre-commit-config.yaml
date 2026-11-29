@@ -9,6 +9,7 @@ repos:
       - id: check-yaml
       - id: check-added-large-files
         args: ["--maxkb=2000"]
+        exclude: ^video/vastu-checker-demo\.mp4$  # the demo video is deliberately in the repo
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.6.9
     hooks:

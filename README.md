@@ -17,6 +17,10 @@ with easy-to-follow suggestions to improve it.
   <img src="docs/figures/app_screenshot.png" width="720" alt="The Vastu Checker window: a house plan with rooms coloured green, yellow and red, and the report card on the right">
 </p>
 
+**Watch the 5-minute demo:** [video/vastu-checker-demo.mp4](video/vastu-checker-demo.mp4), a narrated
+walkthrough of every feature with captions ([subtitles](video/vastu-checker-demo.srt),
+[script](video/script.md)).
+
 ## Run it in 1 minute
 
 ```bash

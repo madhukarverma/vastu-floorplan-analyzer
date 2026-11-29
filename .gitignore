@@ -28,11 +28,10 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Demo video production: tools, voice model, intermediate files and rendered media
+# Demo video production: tools, voice model and intermediate files
+# (the finished video and its subtitles are committed; the separate voice-over track is not)
 video/.venv/
 video/models/
 video/build/
 video/voice-previews/
-video/*.mp4
 video/*.wav
-video/*.srt
