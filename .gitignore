@@ -27,3 +27,12 @@ paper/build/
 Thumbs.db
 .idea/
 .vscode/
+
+# Demo video production: tools, voice model, intermediate files and rendered media
+video/.venv/
+video/models/
+video/build/
+video/voice-previews/
+video/*.mp4
+video/*.wav
+video/*.srt
