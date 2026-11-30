@@ -8,8 +8,9 @@
 | **Voice** | Kokoro-82M v1.0 (open source, Apache-2.0), male voice `am_michael` (calm American English) |
 | **Main example** | Sample house **5. Compact 1BHK studio** (9 × 9 m, score 82.4 Excellent) |
 
-**How to refine:** edit any voice-over line below, or tell me in chat. Scene timings adjust
-themselves to the length of the narration, so you can shorten or lengthen lines freely.
+**How to change it:** edit any voice-over line below, then re-render the video (see
+[README.md](README.md)). Scene timings adjust themselves to the length of the narration, so lines
+can be shortened or lengthened freely.
 
 ---
 
@@ -201,9 +202,10 @@ themselves to the length of the narration, so you can shorten or lengthen lines 
   badges (F5, Tab, Ctrl+Z, R, Delete) show what is being pressed.
 - **Captions:** burned in at the bottom of the video. A separate `.srt` subtitle file is also
   provided, so the captions can be turned off if you prefer.
-- **Pronunciation:** numbers are spelled out for the voice (82.4 is read as "eighty-two point
-  four"). "1BHK" is read as "one B H K". "Brahmasthan" and "pooja" will be respelled if the
-  voice gets them wrong.
+- **Pronunciation:** the voice reads numbers as written (82.4 is read as "eighty-two point
+  four"). A few words are respelled for the voice only, so they sound right: Vastu, Shastra,
+  Purusha, Agni, and "1BHK" (read as "one B H K"). See `SPOKEN` in `make_video.py`; the
+  captions keep the normal spelling.
 - **No background music**, to avoid licensing issues. It can be added later.
 - **Output files:** `video/vastu-checker-demo.mp4`, `video/vastu-checker-demo.srt` and
   `video/voiceover.wav`.

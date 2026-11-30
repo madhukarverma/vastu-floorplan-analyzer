@@ -237,7 +237,7 @@ def build() -> None:
     )
     story.append(
         Paragraph(
-            f"Master\u2019s programme \u00b7 Python programming project \u00b7 Repository: {REPO} (private)",
+            f"Master\u2019s programme \u00b7 Python programming project \u00b7 Repository: {REPO}",
             SMALL,
         )
     )
