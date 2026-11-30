@@ -35,6 +35,9 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "docs" / "report" / "Vastu_Checker_Project_Report.pdf"
 DATE = "30 November 2026"
 REPO = "github.com/madhukarverma/vastu-floorplan-analyzer"
+AUTHOR = "Madhukar Verma"
+ROLL_NO = "205126061"
+INSTITUTE = "National Institute of Technology, Tiruchirappalli (NIT Trichy)"
 
 ACCENT = colors.HexColor("#5b3fd1")
 INK = colors.HexColor("#1f1f29")
@@ -203,7 +206,7 @@ def later_page(canvas, doc) -> None:  # type: ignore[no-untyped-def]
 def footer(canvas, doc) -> None:  # type: ignore[no-untyped-def]
     canvas.setFont(REGULAR, 7.8)
     canvas.setFillColor(MUTED)
-    canvas.drawString(MARGIN, 10 * mm, REPO)
+    canvas.drawString(MARGIN, 10 * mm, f"{AUTHOR} · Roll No. {ROLL_NO} · NIT Trichy")
     canvas.drawRightString(PAGE_W - MARGIN, 10 * mm, f"Page {doc.page} of 2")
 
 
@@ -213,7 +216,7 @@ def build() -> None:
         str(OUT),
         pagesize=A4,
         title="Vastu Checker: Project Report",
-        author="Vastu Checker project",
+        author=AUTHOR,
         subject="Rule-based Vastu Shastra assessment of house floor plans",
     )
     first = Frame(MARGIN, 16 * mm, width, PAGE_H - BAND - 21 * mm, id="first", leftPadding=0, rightPadding=0)
@@ -226,6 +229,12 @@ def build() -> None:
     )
 
     story: list = [NextPageTemplate("later")]
+    story.append(
+        Paragraph(
+            f"Prepared by <b>{AUTHOR}</b> (Roll No. {ROLL_NO}) \u00b7 {INSTITUTE}",
+            style("author", fontSize=9.6, leading=12.4, textColor=INK),
+        )
+    )
     story.append(
         Paragraph(
             f"Master\u2019s programme \u00b7 Python programming project \u00b7 Repository: {REPO} (private)",
