@@ -17,6 +17,9 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - The whole right-hand panel now scrolls (scrollbar plus mouse wheel anywhere over it), not
   just the report box. The wheel no longer changes drop-down lists or number boxes by accident.
+- The licence, citation file, package metadata, project report and research paper now name the
+  author (Madhukar Verma, NIT Trichy) instead of placeholders. The paper was rebuilt from tag
+  `v1.0.0` with only its author block changed.
 
 ## [2.2.0] - 2026-11-20
 
