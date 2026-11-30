@@ -158,6 +158,8 @@ docs/                       approaches, procedure, input format, presentation gu
 
 ## More documents
 
+- [Project report (PDF, 2 pages)](docs/report/Vastu_Checker_Project_Report.pdf): the whole project
+  at a glance, covering objective, approach, scoring model, results, quality and deliverables.
 - [Why this approach?](docs/approaches.md): 8 ways to solve the problem, ranked.
 - [Step-by-step procedure](docs/procedure.md)
 - [House file format](docs/input-format.md)

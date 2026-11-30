@@ -10,6 +10,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - 5-minute narrated demo video (`video/vastu-checker-demo.mp4`, with subtitles), plus its
   script and the recorder that renders it from the real app (`video/`).
+- Two-page project report (`docs/report/Vastu_Checker_Project_Report.pdf`) and the script
+  that builds it; its results table is computed from the sample houses.
 
 ### Changed
 
